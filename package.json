@@ -75,7 +75,7 @@
   },
   "eyeglass": {
     "exports": false,
-    "name": "ibm-plex",
+    "name": "orbtall-axis",
     "sassDir": "scss",
     "needs": "*"
   },
